@@ -1,0 +1,4 @@
+Once upon a time in a small town, there lived a curious student who loved coding.
+They would spend evenings experimenting with models, datasets, and creative projects.
+Every project taught them something new — about engineering, communication, and persistence.
+This is a tiny example dataset. For real results, provide a much larger dataset of similar style.
